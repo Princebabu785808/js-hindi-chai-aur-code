@@ -25,3 +25,7 @@ let someNumber = 33
 let stringNumber = String(someNumber)
 console.log(stringNumber)
 console.log( typeof stringNumber)
+
+// 33 => 33 string me conver kr de rha hai 
+
+
